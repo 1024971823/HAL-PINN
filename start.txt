@@ -1,0 +1,7 @@
+终端输入以下指令启动：
+
+/home/rm/PINN+LSTM/.venv/bin/python /home/rm/PINN+LSTM/pinn_lstm_maxwell.py --epochs 200 --Nf 400 --Ni 100 --Nb 100 --seq_len 6 --T 0.5 --log_every 50 --source line_current --source_x 0.5 --source_y 0.5 --source_amp 1.0 --source_sigma 0.02
+
+/home/rm/PINN+LSTM/.venv/bin/python /home/rm/PINN+LSTM/pinn_lstm_maxwell.py --epochs 8 --log_every 4 --source multi_tanh --source_xs 0.25,0.5,0.75 --source_amp 0.8 --line_width 0.015
+
+/home/rm/PINN+LSTM/.venv/bin/python /home/rm/PINN+LSTM/pinn_lstm_maxwell.py --epochs 8 --log_every 4 --source helical_magnetic --source_amp 1.0 --helix_k 20.0
